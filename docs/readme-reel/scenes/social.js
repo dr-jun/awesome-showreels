@@ -53,7 +53,7 @@
       for (const [s, dot] of [['style from your source', P.accent], ['music on the beat', P.teal || P.accent3], ['MP4 + one HTML', P.ok]]) {
         cx += KIT.tag(ctx, s, cx, 820, { size: 27, h: 58, padX: 18, color: KIT.bright(), dot, fam: 'sans', weight: 600 }) + 16;
       }
-      text(ctx, 'github.com/AwesomeZun/Awesome-Showreels', x, 948, { size: 26, weight: 600, fam: 'mono', color: P.muted });
+      text(ctx, 'github.com/dr-jun/awesome-showreels', x, 948, { size: 26, weight: 600, fam: 'mono', color: P.muted });
     },
   };
 })();

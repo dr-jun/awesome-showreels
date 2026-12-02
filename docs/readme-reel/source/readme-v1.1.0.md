@@ -6,7 +6,7 @@
 
 [🇰🇷 한국어](README.ko.md) · [Quick Install](#-quick-install) · [Examples](#-try-the-examples) · [How it works](#-how-it-works) · [Case studies](#-case-studies)
 
-<img src="https://img.shields.io/github/stars/AwesomeZun/Awesome-Showreels?style=flat-square&color=f5c2e7" alt="Stars"/>
+<img src="https://img.shields.io/github/stars/dr-jun/awesome-showreels?style=flat-square&color=f5c2e7" alt="Stars"/>
 <img src="https://img.shields.io/badge/Claude%20Code-skill%20%2B%20plugin-cba6f7?style=flat-square" alt="Claude Code skill"/>
 <img src="https://img.shields.io/badge/output-MP4%20%2B%20single--file%20HTML-89b4fa?style=flat-square" alt="MP4 + single-file HTML"/>
 <img src="https://img.shields.io/badge/music-synthesized%20on%20the%20beat-94e2d5?style=flat-square" alt="Synthesized music"/>
@@ -111,14 +111,14 @@ A scene renders the same in-phase in every cut (rendered alone, the frames match
 **As a Claude Code plugin**
 
 ```
-/plugin marketplace add AwesomeZun/Awesome-Showreels
+/plugin marketplace add dr-jun/awesome-showreels
 /plugin install awesome-showreels@awesome-showreels
 ```
 
 **Or as a personal skill**
 
 ```bash
-git clone https://github.com/AwesomeZun/Awesome-Showreels.git
+git clone https://github.com/dr-jun/awesome-showreels.git
 cp -r Awesome-Showreels/skills/motion-showreel ~/.claude/skills/
 ```
 
@@ -233,8 +233,8 @@ Each example's README walks through its source, the tone pass decisions, the cap
 The method comes from real productions. Their media is not part of this repo; they are described here as text only.
 
 - **K-BeautyGate (hackathon pitch).** A 30-second cosmetics-ad × AI-agent product tour at 120 BPM: plush pastel mascot poses generated from the client's mascot and lifted with macOS Vision, springy character motion with blinks and jelly, the real app UI animated as layers inside a phone, a dark climax, a mascot lineup bouncing on the beat. 45-, 53- and 60-second comprehension variants re-synthesized their music rather than stretching it. Built by 24 agents (build, review, fix) in about 25 minutes.
-- **[FlyGate](https://github.com/AwesomeZun/Project-FlyGate) (narrated reels).** A 1-minute intro, a 4.8-minute full reel, 15- and 30-second shorts and vertical versions, with Gemini narration verified by speech-to-text, scene lengths driven by the voice, captions burned in, and terminal scenes in the CC-statusline grammar.
-- **[FDDD](https://github.com/AwesomeZun/FDDD) (research data reel).** 128 BPM, 16 bars for 30 s and an independently edited 8-bar 15-s cut: real point clouds, connectome lines, docking scores as impact numbers, a poster frame that breaks into slices, and credits that separate computed from authored ("Real docking scores. Real spikes. Nothing faked.").
+- **[FlyGate](https://github.com/dr-jun/Project-FlyGate) (narrated reels).** A 1-minute intro, a 4.8-minute full reel, 15- and 30-second shorts and vertical versions, with Gemini narration verified by speech-to-text, scene lengths driven by the voice, captions burned in, and terminal scenes in the CC-statusline grammar.
+- **[FDDD](https://github.com/dr-jun/FDDD) (research data reel).** 128 BPM, 16 bars for 30 s and an independently edited 8-bar 15-s cut: real point clouds, connectome lines, docking scores as impact numbers, a poster frame that breaks into slices, and credits that separate computed from authored ("Real docking scores. Real spikes. Nothing faked.").
 - **CC-statusline (terminal tool reel).** The tool's Catppuccin palette, one giant word per command, real terminal captures tilted in 3D with a zoom to the key line, and glitch and typing transitions.
 
 ---

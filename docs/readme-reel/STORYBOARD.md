@@ -34,7 +34,7 @@ meant to be read; three sizes per slab (display numbers 64 px and up, names and 
 | sound | `04` `SOUND ON THE BEAT` | `PASS` only when `verify_sync.py` passed |
 | narration | `05` `NARRATION · OPTIONAL · BYOK` | `Charon · dry run, no voice`, `your own Gemini key`, `playhead ×1.25` |
 | ship | `06` `DELIVERY, VERIFIED` | `plays offline, from any folder` (what `build.mjs --verify` checks) |
-| social | `A CLAUDE CODE SKILL` | title `Awesome` / `[Showreels]`, tagline `Any repo in.` / `A beat-synced showreel out.`, tags `style from your source`, `music on the beat`, `MP4 + one HTML`, `github.com/AwesomeZun/Awesome-Showreels` |
+| social | `A CLAUDE CODE SKILL` | title `Awesome` / `[Showreels]`, tagline `Any repo in.` / `A beat-synced showreel out.`, tags `style from your source`, `music on the beat`, `MP4 + one HTML`, `github.com/dr-jun/awesome-showreels` |
 
 Every loop carries the brand mark `AWESOME SHOWREELS` with the play glyph, top right. The sizzle's title card
 (`sizzle/title/`) uses the same tagline as the social card and the README's subtitle: `Any repo in. A beat-synced

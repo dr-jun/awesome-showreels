@@ -28,7 +28,7 @@
         const s = cmd.slice(0, Math.ceil(cmd.length * ty)), caret = Math.floor(env.lt * 3) % 2 === 0 || ty < 1;
         H_.chip(ctx, s + (caret ? '▍' : ' '), 960, 632, { size: 28, align: 'center', ring: rgba(C.accent3, 0.6), color: C.ink });
       }
-      H_.txt(ctx, 'github.com/AwesomeZun/Awesome-Showreels', 960, 700, { size: 26, weight: 500, fam: 'M', align: 'center', color: C.muted, a: Ease.outC(clamp((b - 2.5) / 0.5)), ls: 0 });
+      H_.txt(ctx, 'github.com/dr-jun/awesome-showreels', 960, 700, { size: 26, weight: 500, fam: 'M', align: 'center', color: C.muted, a: Ease.outC(clamp((b - 2.5) / 0.5)), ls: 0 });
     },
   };
 })();

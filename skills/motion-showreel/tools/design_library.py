@@ -36,7 +36,7 @@ from pathlib import Path
 SITE = "https://shiraki.design"
 LIBRARY = "shiraki.design YAML Library"
 TERMS = SITE + "/en/terms"
-UA = "motion-showreel design_library.py (one entry at a time; https://github.com/AwesomeZun/Awesome-Showreels)"
+UA = "motion-showreel design_library.py (one entry at a time; https://github.com/dr-jun/awesome-showreels)"
 PER_RUN, PER_DAY, PAUSE = 3, 10, 1.5
 INDEX_TTL = 7 * 86400
 NOTICE = ("Cached for your own use under the shiraki.design terms (" + TERMS + "): do not redistribute, publish or "
