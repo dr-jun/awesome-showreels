@@ -7,7 +7,7 @@ writer (a dynamic 15-second 2D motion-graphics reel in a style tied to the core 
 is within 2 seconds; one core message; at most four scenes; every text readable), in Korean like the app, and grows
 a 30-second cut at the same tempo. Every colour on its stage is computed by the app's own code.
 
-- Web version with every cut: [`dist/mood-fm-v1.0.0.html`](dist/mood-fm-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/mood-fm/dist/mood-fm-v1.0.0.html))
+- Web version with every cut: [`dist/mood-fm-v1.0.0.html`](dist/mood-fm-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/mood-fm/dist/mood-fm-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > MOOD FM is a real app (a toyz original, Chrome Club collection). Its stage colours, stations and track names come

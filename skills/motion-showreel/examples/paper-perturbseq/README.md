@@ -6,7 +6,7 @@ the pooled screen into droplets; sorts the screen's heatmap into its real cluste
 and finds the hub; and goes back into the tissue, where the freed T cell kills. Nothing here picks a preset: palette,
 type, motion and music come from `source/` and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/perturb-seq-exhaustion-v2.0.0.html`](dist/perturb-seq-exhaustion-v2.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/paper-perturbseq/dist/perturb-seq-exhaustion-v2.0.0.html))
+- Web version with every cut: [`dist/perturb-seq-exhaustion-v2.0.0.html`](dist/perturb-seq-exhaustion-v2.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/paper-perturbseq/dist/perturb-seq-exhaustion-v2.0.0.html))
 - Cuts: `short` (9 bars = 18.6 s), `30` (15 bars = 31.0 s), all at 116 BPM.
 
 > Perturb-seq: regulators of T-cell exhaustion is fictional. Every name, number and screen is demo content made for this example.

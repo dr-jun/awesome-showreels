@@ -3,7 +3,7 @@
 A 1920s invitation, a menu and a house style go in; a gilded, nocturnal reel comes out: an emerald door drawn in gold, a fan of gold ribs, a sunburst invitation and a small swing band. Nothing here picks a preset: palette, type, motion and music were derived from `source/` and written to `style.json` with the reasoning for every decision.
 
 - Demo (short cut, with its music): [`assets/demo-art-deco-v1.0.0.mp4`](../../../../assets/demo-art-deco-v1.0.0.mp4)
-- Web version with every cut: [`dist/the-emerald-fan-v1.0.0.html`](dist/the-emerald-fan-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/art-deco/dist/the-emerald-fan-v1.0.0.html))
+- Web version with every cut: [`dist/the-emerald-fan-v1.0.0.html`](dist/the-emerald-fan-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/art-deco/dist/the-emerald-fan-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > THE EMERALD FAN is fictional. Every name, number and screen is demo content made for this example.

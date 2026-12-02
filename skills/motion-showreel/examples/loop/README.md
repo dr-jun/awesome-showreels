@@ -6,7 +6,7 @@ The reel follows the brief GitReels gives its one-shot reel writer (a dynamic 15
 style tied to the core of the project; the name and what it is within 2 seconds; one core message; at most four
 scenes; every text readable), in Korean like the app, and grows a 30-second cut at the same tempo.
 
-- Web version with every cut: [`dist/loop-v1.0.0.html`](dist/loop-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/loop/dist/loop-v1.0.0.html))
+- Web version with every cut: [`dist/loop-v1.0.0.html`](dist/loop-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/loop/dist/loop-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > LOOP is a real app (a toyz original, Chrome Club collection). The routines and the crew on screen are its fictional

@@ -8,7 +8,7 @@ rainbow blooms band by band. The 30-second cut adds him pulling up the leaf, fin
 a puddle together. One of the 24 styles studied from eight repositories of code-rendered video; only the style is
 borrowed.
 
-- Web version with every cut: [`dist/watercolour-toon-v1.0.0.html`](dist/watercolour-toon-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/watercolour-toon/dist/watercolour-toon-v1.0.0.html))
+- Web version with every cut: [`dist/watercolour-toon-v1.0.0.html`](dist/watercolour-toon-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/watercolour-toon/dist/watercolour-toon-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 비 오는 날의 밤톨이 is fictional. Every wash is painted by code; the harp, violins, pizzicato, flute and glockenspiel are recordings from CC0 libraries.

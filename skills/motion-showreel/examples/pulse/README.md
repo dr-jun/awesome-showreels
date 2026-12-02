@@ -7,7 +7,7 @@ what it is within 2 seconds; one core message; at most four scenes; every text r
 and grows a 30-second cut at the same tempo. Every screen in it is the app itself, captured from its production
 build with its own fictional sample data; the look comes from the app's own design tokens.
 
-- Web version with every cut: [`dist/pulse-v1.0.1.html`](dist/pulse-v1.0.1.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/pulse/dist/pulse-v1.0.1.html))
+- Web version with every cut: [`dist/pulse-v1.0.1.html`](dist/pulse-v1.0.1.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/pulse/dist/pulse-v1.0.1.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > Pulse is a real app (a toyz original, Play Objects collection). The projects, to-dos and releases on screen are its

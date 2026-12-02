@@ -8,7 +8,7 @@ name again: 한 방울이 모이면, 톡! The 30-second cut adds a glass filling
 drops landing on a pink surface, each with its 톡!. One of the 24 styles studied from eight repositories of
 code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/liquid-v1.0.0.html`](dist/liquid-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/liquid/dist/liquid-v1.0.0.html))
+- Web version with every cut: [`dist/liquid-v1.0.0.html`](dist/liquid-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/liquid/dist/liquid-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 톡톡 스파클링 is fictional. The liquid is rendered by a WebGL2 shader written for this example; the kalimba and glockenspiel are recordings from a CC0 library.

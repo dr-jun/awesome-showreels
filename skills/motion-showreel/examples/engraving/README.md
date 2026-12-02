@@ -8,7 +8,7 @@ roundel opens on its mandible; at the end the beetle is coloured by hand: 가장
 30-second cut adds a swallowtail washed in yellow with its blue lunules and red eyespot, and a specimen sheet of four
 more insects. One of the 24 styles studied from eight repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/engraving-v1.0.0.html`](dist/engraving-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/engraving/dist/engraving-v1.0.0.html))
+- Web version with every cut: [`dist/engraving-v1.0.0.html`](dist/engraving-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/engraving/dist/engraving-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 한반도 곤충 도감 is fictional, and its insects are decorative drawings, not scientific plates. Every line is drawn by code; the music plays recorded instruments from two CC0 libraries.

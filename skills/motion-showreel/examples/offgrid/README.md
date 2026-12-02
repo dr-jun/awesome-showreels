@@ -7,7 +7,7 @@ tied to the core of the project; the name and what it is within 2 seconds; one c
 every text readable), in Korean like the app, and grows a 30-second cut at the same tempo. The map is the app's own
 (OpenStreetMap under its dark filter), the places and the walk are its fictional sample data.
 
-- Web version with every cut: [`dist/offgrid-v1.0.0.html`](dist/offgrid-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/offgrid/dist/offgrid-v1.0.0.html))
+- Web version with every cut: [`dist/offgrid-v1.0.0.html`](dist/offgrid-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/offgrid/dist/offgrid-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > OFFGRID is a real app (a toyz original, Chrome Club collection). The places and the walk are its fictional sample

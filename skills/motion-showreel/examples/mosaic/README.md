@@ -8,7 +8,7 @@ The 30-second cut adds a seed growing into a flower, where only the changing til
 corridor while a counter runs to 14,400. One of the 24 styles studied from eight repositories of code-rendered
 video; only the style is borrowed.
 
-- Web version with every cut: [`dist/mosaic-v1.0.0.html`](dist/mosaic-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/mosaic/dist/mosaic-v1.0.0.html))
+- Web version with every cut: [`dist/mosaic-v1.0.0.html`](dist/mosaic-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/mosaic/dist/mosaic-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 유리 타일 정원 is fictional. Every tile is drawn by code; the glockenspiel, marimba, wine glass and tubular bell are recordings from CC0 libraries.

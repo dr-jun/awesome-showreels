@@ -7,7 +7,7 @@ per group blooms into heatmaps and every mouse's centre time becomes a dot; the 
 and the end states the finding next to the 3Rs of animal welfare. Nothing here picks a preset: palette, type, motion
 and music come from `source/` and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/gut-metabolite-anxiety-v1.0.0.html`](dist/gut-metabolite-anxiety-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/paper-behaviour/dist/gut-metabolite-anxiety-v1.0.0.html))
+- Web version with every cut: [`dist/gut-metabolite-anxiety-v1.0.0.html`](dist/gut-metabolite-anxiety-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/paper-behaviour/dist/gut-metabolite-anxiety-v1.0.0.html))
 - Cuts: `short` (8 bars = 18.5 s), `30` (13 bars = 30.0 s), all at 104 BPM.
 
 > A gut bacterial metabolite eases anxiety-like behaviour is fictional. Every name, number and screen is demo content made for this example.

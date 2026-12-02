@@ -8,7 +8,7 @@ stopped at the next node: 보이지 않는 공격까지, 먼저. The 30-second c
 that attacks break on. One of the 24 styles from the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab);
 only the style is borrowed.
 
-- Web version with every cut: [`dist/dark-neon-v1.0.0.html`](dist/dark-neon-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/dark-neon/dist/dark-neon-v1.0.0.html))
+- Web version with every cut: [`dist/dark-neon-v1.0.0.html`](dist/dark-neon-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/dark-neon/dist/dark-neon-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 센티넬 X is fictional, and so are its numbers. Every tube is drawn by code.

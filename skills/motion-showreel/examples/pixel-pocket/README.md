@@ -6,7 +6,7 @@ signal dies in the forest and the offline map takes over, the summit is stamped 
 a campfire whose light flickers in dithered rings. Nothing here picks a preset: palette, type, motion and music come
 from `source/` and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/ridgeline-pocket-v2.0.0.html`](dist/ridgeline-pocket-v2.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/pixel-pocket/dist/ridgeline-pocket-v2.0.0.html))
+- Web version with every cut: [`dist/ridgeline-pocket-v2.0.0.html`](dist/ridgeline-pocket-v2.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/pixel-pocket/dist/ridgeline-pocket-v2.0.0.html))
 - Cuts: `short` (9 bars = 20.0 s), `30` (14 bars = 31.1 s), all at 108 BPM.
 
 > Ridgeline Pocket is fictional. Every name, number and screen is demo content made for this example.

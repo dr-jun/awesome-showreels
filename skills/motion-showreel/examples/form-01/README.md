@@ -7,7 +7,7 @@ dynamic 15-second 2D motion-graphics reel in a style tied to the core of the pro
 2 seconds; one core message; at most four scenes; every text readable), in Korean like the app, and grows a
 30-second cut at the same tempo. The board on screen is the app's own sample board, its mockups the app's own SVGs.
 
-- Web version with every cut: [`dist/form-01-v1.0.0.html`](dist/form-01-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/form-01/dist/form-01-v1.0.0.html))
+- Web version with every cut: [`dist/form-01-v1.0.0.html`](dist/form-01-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/form-01/dist/form-01-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > FORM / 01 is a real app (a toyz original, Chrome Club collection). The board, mockups and comments on screen are its

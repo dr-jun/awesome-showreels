@@ -7,7 +7,7 @@ flowing lines, the lines gather into the letters of the title and let go; then t
 water, light, each its own field and colour) and a visitor the lines part round. One of the 24 styles from the series
 after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/generative-art-v1.0.0.html`](dist/generative-art-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/generative-art/dist/generative-art-v1.0.0.html))
+- Web version with every cut: [`dist/generative-art-v1.0.0.html`](dist/generative-art-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/generative-art/dist/generative-art-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 흐름의 지도 is fictional. Every line is drawn by code from a seed and the time.

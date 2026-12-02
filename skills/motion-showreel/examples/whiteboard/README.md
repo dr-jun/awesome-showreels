@@ -9,7 +9,7 @@ line 링크 누르기 전, 3초만. The 30-second cut adds a phishing mail with 
 instead. Different from `sketchnote` (colour visual notes): this is the classic hand-and-camera explainer. One of
 the 24 styles from the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/whiteboard-v1.0.0.html`](dist/whiteboard-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/whiteboard/dist/whiteboard-v1.0.0.html))
+- Web version with every cut: [`dist/whiteboard-v1.0.0.html`](dist/whiteboard-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/whiteboard/dist/whiteboard-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 한결상사 and its addresses are fictional. The board, the drawings and the hand are code.

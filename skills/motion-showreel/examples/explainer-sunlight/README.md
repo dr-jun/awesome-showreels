@@ -9,7 +9,7 @@ pictures. The 60-second cut adds the slow random walk out of the Sun and an auro
 palette, type, motion and music come from `source/` and are written to `style.json` with the reasoning for every
 decision.
 
-- Web version with every cut: [`dist/sunlight-for-breakfast-v1.0.0.html`](dist/sunlight-for-breakfast-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/explainer-sunlight/dist/sunlight-for-breakfast-v1.0.0.html))
+- Web version with every cut: [`dist/sunlight-for-breakfast-v1.0.0.html`](dist/sunlight-for-breakfast-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/explainer-sunlight/dist/sunlight-for-breakfast-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), `60` (32 bars = 60.0 s), all at 128 BPM.
 
 > An explainer of a real journey. The numbers on screen are rounded textbook values (`source/notes.md`); where estimates differ, as for the time light takes to get out of the Sun, the range is shown. The pictures are drawings, not to scale.

@@ -7,7 +7,7 @@ hours and every one of the 4,812 tracked cells moves, leaving its track; one fou
 notochord glows. Nothing here picks a preset: palette, type, motion and music come from `source/` and are written to
 `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/zebrafish-light-sheet-v2.0.0.html`](dist/zebrafish-light-sheet-v2.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/paper-imaging/dist/zebrafish-light-sheet-v2.0.0.html))
+- Web version with every cut: [`dist/zebrafish-light-sheet-v2.0.0.html`](dist/zebrafish-light-sheet-v2.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/paper-imaging/dist/zebrafish-light-sheet-v2.0.0.html))
 - Cuts: `short` (8 bars = 20.9 s), `30` (12 bars = 31.3 s), all at 92 BPM.
 
 > Light-sheet tracking of the zebrafish embryo is fictional. Every name, number and screen is demo content made for this example.

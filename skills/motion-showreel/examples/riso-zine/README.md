@@ -3,7 +3,7 @@
 A zine's README, house style and flyer go in; a loud, hand-made reel comes out: two riso drums printing off register, stamps, a mixtape and the release-show poster. Nothing here picks a preset: palette, type, motion and music were derived from `source/` and written to `style.json` with the reasoning for every decision.
 
 - Demo (short cut, with its music): [`assets/demo-riso-zine-v1.0.0.mp4`](../../../../assets/demo-riso-zine-v1.0.0.mp4)
-- Web version with every cut: [`dist/paper-jam-07-v1.0.0.html`](dist/paper-jam-07-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/riso-zine/dist/paper-jam-07-v1.0.0.html))
+- Web version with every cut: [`dist/paper-jam-07-v1.0.0.html`](dist/paper-jam-07-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/riso-zine/dist/paper-jam-07-v1.0.0.html))
 - Cuts: `short` (10 bars = 15.0 s), `30` (20 bars = 30.0 s), all at 160 BPM.
 
 > PAPER JAM #07 is fictional. Every name, number and screen is demo content made for this example.

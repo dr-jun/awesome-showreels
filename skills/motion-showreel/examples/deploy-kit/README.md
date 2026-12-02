@@ -7,7 +7,7 @@ reel in a style tied to the core of the project; the name and what it is within 
 four scenes; every text readable), in Korean like the app, and grows a 30-second cut at the same tempo. Every panel in
 it is the app itself, captured from its production build with its own fictional example kit.
 
-- Web version with every cut: [`dist/deploy-kit-v1.0.1.html`](dist/deploy-kit-v1.0.1.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/deploy-kit/dist/deploy-kit-v1.0.1.html))
+- Web version with every cut: [`dist/deploy-kit-v1.0.1.html`](dist/deploy-kit-v1.0.1.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/deploy-kit/dist/deploy-kit-v1.0.1.html))
 - Cuts: `short` (11 bars = 15.0 s), `30` (22 bars = 30.0 s), all at 176 BPM.
 
 > Deploy Kit is a real app (a toyz original, Play Objects collection). The kit on screen is its fictional example,

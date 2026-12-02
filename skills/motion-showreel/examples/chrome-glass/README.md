@@ -7,7 +7,7 @@ differently at the edges, and the chrome cap comes down and lands: 단단한 잔
 notes, each a field of colour seen through the glass. One of the 24 styles from the series after the video
 *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/chrome-glass-v1.0.0.html`](dist/chrome-glass-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/chrome-glass/dist/chrome-glass-v1.0.0.html))
+- Web version with every cut: [`dist/chrome-glass-v1.0.0.html`](dist/chrome-glass-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/chrome-glass/dist/chrome-glass-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 글래스 노트 No.3 is fictional. The bottle is not a picture: it is raymarched in a WebGL2 shader every frame.

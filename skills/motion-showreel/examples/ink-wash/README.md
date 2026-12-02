@@ -7,7 +7,7 @@ parapet, the title is brushed in and a red seal lands; then the scroll moves on 
 먹빛 성곽을 따라, 하루. The 30-second cut adds the gates (숭례문, 흥인지문, 숙정문, 창의문) and the night walk. One of the
 24 styles from the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/ink-wash-v1.0.0.html`](dist/ink-wash-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/ink-wash/dist/ink-wash-v1.0.0.html))
+- Web version with every cut: [`dist/ink-wash-v1.0.0.html`](dist/ink-wash-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/ink-wash/dist/ink-wash-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 도성 한 바퀴 is a fictional tour on a real wall. Every wash and stroke is drawn by code.

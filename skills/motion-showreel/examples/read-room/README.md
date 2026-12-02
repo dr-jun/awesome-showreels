@@ -7,7 +7,7 @@ and what it is within 2 seconds; one core message; at most four scenes; every te
 app, and grows a 30-second cut at the same tempo. The essay, its highlights and its notes are the app's own,
 captured from its production build with its fictional sample room.
 
-- Web version with every cut: [`dist/read-room-v1.0.1.html`](dist/read-room-v1.0.1.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/read-room/dist/read-room-v1.0.1.html))
+- Web version with every cut: [`dist/read-room-v1.0.1.html`](dist/read-room-v1.0.1.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/read-room/dist/read-room-v1.0.1.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > Read Room is a real app (a toyz original, Play Objects collection). The essay and the readers on screen are its

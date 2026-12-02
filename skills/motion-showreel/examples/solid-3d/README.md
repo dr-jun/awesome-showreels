@@ -10,7 +10,7 @@ frame pushes into depth, turns on a cube, flips tile by tile, folds and flips. I
 3D layer (`runtime/g3.js` on three.js); nothing here picks a preset: palette, type, motion and music come from
 `source/` and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/solid-3d-v1.0.0.html`](dist/solid-3d-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/solid-3d/dist/solid-3d-v1.0.0.html))
+- Web version with every cut: [`dist/solid-3d-v1.0.0.html`](dist/solid-3d-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/solid-3d/dist/solid-3d-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 모노블록 is fictional. The speaker is code: rounded boxes, a lathe, discs and a grille texture drawn in code, lit in 3D.

@@ -8,7 +8,7 @@ the encoder and decoder are drawn anew, and the paper's result closes it with th
 the authors. Nothing here picks a preset: palette, type, motion and music come from `source/` and are written to
 `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/attention-explainer-v1.0.0.html`](dist/attention-explainer-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/paper-transformer/dist/attention-explainer-v1.0.0.html))
+- Web version with every cut: [`dist/attention-explainer-v1.0.0.html`](dist/attention-explainer-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/paper-transformer/dist/attention-explainer-v1.0.0.html))
 - Cuts: `short` (8 bars = 17.5 s), `30` (14 bars = 30.5 s), all at 110 BPM.
 
 > An unofficial explainer of a published paper (Vaswani et al., 2017), not affiliated with or endorsed by its authors. The numbers on screen are quoted from the paper; the toy model, the example sentence and the drawings are ours.

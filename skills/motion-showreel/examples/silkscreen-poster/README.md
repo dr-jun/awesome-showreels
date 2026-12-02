@@ -8,7 +8,7 @@ distance and time; at the end the five posters drop onto their pegs: 다섯 길,
 shows two courses, the 30-second cut all five. One of the 24 styles studied from eight repositories of code-rendered
 video; only the style is borrowed.
 
-- Web version with every cut: [`dist/silkscreen-poster-v1.0.0.html`](dist/silkscreen-poster-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/silkscreen-poster/dist/silkscreen-poster-v1.0.0.html))
+- Web version with every cut: [`dist/silkscreen-poster-v1.0.0.html`](dist/silkscreen-poster-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/silkscreen-poster/dist/silkscreen-poster-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 바람섬 and its five courses are fictional. Every poster is drawn by code; the harmonica is a recorded instrument from a CC0 library.

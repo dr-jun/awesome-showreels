@@ -7,7 +7,7 @@ app card counts its steps, and a 동네 1등 burst drops a crown on its head: �
 neighbourhood podium and a recommended route traced in paw prints. One of the 24 styles from the series after the
 video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/cartoon-v1.0.0.html`](dist/cartoon-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/cartoon/dist/cartoon-v1.0.0.html))
+- Web version with every cut: [`dist/cartoon-v1.0.0.html`](dist/cartoon-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/cartoon/dist/cartoon-v1.0.0.html))
 - Cuts: `short` (9 bars = 15.0 s), `30` (18 bars = 30.0 s), all at 144 BPM.
 
 > 산책왕 멍멍 is fictional. 멍멍 is drawn by code, legs and all.

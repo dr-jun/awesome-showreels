@@ -3,7 +3,7 @@
 A race-timing app's README, brand guide and design tokens go in; a fast broadcast-graphics reel comes out: a countdown and the gun, real splits per kilometre, the one big number, the finish card. Nothing here picks a preset: palette, type, motion and music were derived from `source/` and written to `style.json` with the reasoning for every decision.
 
 - Demo (short cut, with its music): [`assets/demo-sports-kinetic-v1.0.0.mp4`](../../../../assets/demo-sports-kinetic-v1.0.0.mp4)
-- Web version with every cut: [`dist/velmora-42-v1.0.0.html`](dist/velmora-42-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/sports-kinetic/dist/velmora-42-v1.0.0.html))
+- Web version with every cut: [`dist/velmora-42-v1.0.0.html`](dist/velmora-42-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/sports-kinetic/dist/velmora-42-v1.0.0.html))
 - Cuts: `short` (12 bars = 16.4 s), `30` (22 bars = 30.0 s), all at 176 BPM.
 
 > VELMORA 42 is fictional. Every name, number and screen is demo content made for this example.

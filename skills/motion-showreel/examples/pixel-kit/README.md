@@ -7,7 +7,7 @@ banner, all in the browser. The reel follows the brief GitReels gives its one-sh
 core message; at most four scenes; every text readable), in Korean like the app, and grows a 30-second cut at the
 same tempo. Every design on screen was drawn by the app's own renderer.
 
-- Web version with every cut: [`dist/pixel-kit-v1.0.0.html`](dist/pixel-kit-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/pixel-kit/dist/pixel-kit-v1.0.0.html))
+- Web version with every cut: [`dist/pixel-kit-v1.0.0.html`](dist/pixel-kit-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/pixel-kit/dist/pixel-kit-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > PIXEL KIT is a real app (a toyz original, Chrome Club collection). The kits and designs on screen are its fictional

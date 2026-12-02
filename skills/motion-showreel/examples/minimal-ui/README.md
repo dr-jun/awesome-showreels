@@ -8,7 +8,7 @@ the card and confetti bursts; the core line 할 일은 딱 세 칸. closes it. T
 a streak badge and the one setting the app has. One of the 24 styles from the series after the video
 *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/minimal-ui-v1.0.0.html`](dist/minimal-ui-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/minimal-ui/dist/minimal-ui-v1.0.0.html))
+- Web version with every cut: [`dist/minimal-ui-v1.0.0.html`](dist/minimal-ui-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/minimal-ui/dist/minimal-ui-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 하루 세 칸 is fictional. Every screen is drawn in code; there is no app behind it.

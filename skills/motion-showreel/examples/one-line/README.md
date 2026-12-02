@@ -8,7 +8,7 @@ lifting the pen: 한 번도 떼지 않은 선. The 30-second cut follows the who
 notebook written in, the plant climbed leaf by leaf. One of the 24 styles studied from eight repositories of
 code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/one-line-v1.0.0.html`](dist/one-line-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/one-line/dist/one-line-v1.0.0.html))
+- Web version with every cut: [`dist/one-line-v1.0.0.html`](dist/one-line-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/one-line/dist/one-line-v1.0.0.html))
 - Cuts: `short` (5 bars = 15.0 s), `30` (10 bars = 30.0 s), all at 80 BPM.
 
 > 이음 만년필 is fictional. The line is drawn by code; the piano and cello are recordings from two CC0 libraries.

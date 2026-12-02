@@ -8,7 +8,7 @@ the word. The 60-second cut adds a stack of layers seen from the side and a temp
 comes from a two-dimensional toy the reel names as one. Nothing here picks a preset: palette, type, motion and music
 come from `source/` and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/next-word-explainer-v1.0.0.html`](dist/next-word-explainer-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/explainer-llm/dist/next-word-explainer-v1.0.0.html))
+- Web version with every cut: [`dist/next-word-explainer-v1.0.0.html`](dist/next-word-explainer-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/explainer-llm/dist/next-word-explainer-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), `60` (24 bars = 60.0 s), all at 96 BPM.
 
 > An explainer of a real idea, drawn with a two-dimensional toy: its fifteen word arrows are placed by hand, and every attention weight, score and probability on screen is computed from them (`model-src/toy.py`). Real models use thousands of dimensions and learn their arrows from text; the reel says so on screen.

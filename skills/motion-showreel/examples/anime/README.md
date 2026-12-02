@@ -7,7 +7,7 @@ side on the bench, seen from behind, the board blinking 3분 후 도착: 그 봄
 adds the sky with a gust of petals (그 3분이 우리의 전부였다) and the bus finally pulling in. One of the 24 styles
 from the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/anime-v1.0.0.html`](dist/anime-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/anime/dist/anime-v1.0.0.html))
+- Web version with every cut: [`dist/anime-v1.0.0.html`](dist/anime-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/anime/dist/anime-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 벚꽃 정류장 is fictional. The sky, the tree and the people are painted by code.

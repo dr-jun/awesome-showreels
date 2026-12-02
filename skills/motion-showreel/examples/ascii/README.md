@@ -7,7 +7,7 @@ of characters fly in and land as the shaded donut, which spins: 글자가 모이
 the dashboard itself (CPU, memory, network, processes) and a one-line install. One of the 24 styles from the series
 after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/ascii-v1.0.0.html`](dist/ascii-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/ascii/dist/ascii-v1.0.0.html))
+- Web version with every cut: [`dist/ascii-v1.0.0.html`](dist/ascii-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/ascii/dist/ascii-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > termpan is fictional. Every picture in it is characters on one grid.

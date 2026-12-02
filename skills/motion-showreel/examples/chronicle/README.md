@@ -8,7 +8,7 @@ and still a guitar; the year rolls up like an odometer, the tree beside the shop
 백 년 동안, 음악을 팔았습니다. The 30-second cut gives every era two bars. One of the 24 styles studied from eight
 repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/chronicle-v1.0.0.html`](dist/chronicle-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/chronicle/dist/chronicle-v1.0.0.html))
+- Web version with every cut: [`dist/chronicle-v1.0.0.html`](dist/chronicle-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/chronicle/dist/chronicle-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 소리상회 is fictional. Every era is drawn by code; the upright piano, trumpet, kalimba and glockenspiel are recordings from CC0 libraries.

@@ -7,7 +7,7 @@ the satellites switch on across three shells as a counter runs to 300: 궤도 �
 adds one satellite in wireframe with its telemetry and a collision warning it steps out of. One of the 24 styles
 from the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/hologram-v1.0.0.html`](dist/hologram-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/hologram/dist/hologram-v1.0.0.html))
+- Web version with every cut: [`dist/hologram-v1.0.0.html`](dist/hologram-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/hologram/dist/hologram-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 오르빗 컨트롤 is fictional. The globe, the orbits and the satellites are drawn by code.

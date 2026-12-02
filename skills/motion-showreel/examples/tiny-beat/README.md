@@ -7,7 +7,7 @@ name and what it is within 2 seconds; one core message; at most four scenes; eve
 app, and grows a 30-second cut at the same tempo. Its sequencer plays in time with the reel's own music; every panel
 is the app itself, captured from its production build with the date pinned.
 
-- Web version with every cut: [`dist/tiny-beat-v1.0.1.html`](dist/tiny-beat-v1.0.1.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/tiny-beat/dist/tiny-beat-v1.0.1.html))
+- Web version with every cut: [`dist/tiny-beat-v1.0.1.html`](dist/tiny-beat-v1.0.1.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/tiny-beat/dist/tiny-beat-v1.0.1.html))
 - Cuts: `short` (5 bars = 15.0 s), `30` (10 bars = 30.0 s), all at 80 BPM.
 
 > Tiny Beat is a real app (a toyz original, Play Objects collection). The beats on screen are the ones the app makes

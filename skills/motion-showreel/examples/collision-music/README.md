@@ -7,7 +7,7 @@ a chord: 떨어지는 모든 것이 노래가 돼요. A staff card in the corner
 30-second cut adds the same slope as a vibraphone and a glockenspiel and a duet in call and answer. One of the 24
 styles studied from eight repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/collision-music-v1.0.0.html`](dist/collision-music-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/collision-music/dist/collision-music-v1.0.0.html))
+- Web version with every cut: [`dist/collision-music-v1.0.0.html`](dist/collision-music-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/collision-music/dist/collision-music-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 통통 악기 놀이 is fictional. Every bar and marble is drawn by code; the marimba, vibraphone and glockenspiel are recordings from a CC0 library.

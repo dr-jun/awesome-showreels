@@ -6,7 +6,7 @@ taped print while the pen keeps the log; the protocol and the 96-well plate fill
 bar chart, two times the mature enterocytes. Nothing here picks a preset: palette, type, motion and music come from
 `source/` and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/wnt-pulse-organoids-v2.0.0.html`](dist/wnt-pulse-organoids-v2.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/paper-organoid/dist/wnt-pulse-organoids-v2.0.0.html))
+- Web version with every cut: [`dist/wnt-pulse-organoids-v2.0.0.html`](dist/wnt-pulse-organoids-v2.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/paper-organoid/dist/wnt-pulse-organoids-v2.0.0.html))
 - Cuts: `short` (8 bars = 19.2 s), `30` (13 bars = 31.2 s), all at 100 BPM.
 
 > A timed WNT pulse doubles mature enterocytes is fictional. Every name, number and screen is demo content made for this example.

@@ -7,7 +7,7 @@ letter by letter in bulbs and the bulbs start to chase, over a subtitle: 1962년
 cut adds the projector with its reels turning and three intertitles for the opening programme. One of the 24 styles
 from the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/old-film-v1.0.0.html`](dist/old-film-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/old-film/dist/old-film-v1.0.0.html))
+- Web version with every cut: [`dist/old-film-v1.0.0.html`](dist/old-film-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/old-film/dist/old-film-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 동명극장 is fictional, and so are the three films. The worn print is code.

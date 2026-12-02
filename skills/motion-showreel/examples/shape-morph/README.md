@@ -8,7 +8,7 @@ and the reel loops. The 30-second cut adds a loader ring, a switch and a bar cha
 shape lands a marimba note a step higher. One of the 24 styles studied from eight repositories of code-rendered
 video; only the style is borrowed.
 
-- Web version with every cut: [`dist/shape-morph-v1.0.0.html`](dist/shape-morph-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/shape-morph/dist/shape-morph-v1.0.0.html))
+- Web version with every cut: [`dist/shape-morph-v1.0.0.html`](dist/shape-morph-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/shape-morph/dist/shape-morph-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 한 점 플래너 is fictional. The shape is drawn by code; the marimba is a recording from a CC0 library.

@@ -8,7 +8,7 @@ quarter about its corner on every beat while 원, 사각, 삼각. land one by on
 flipping in a diagonal wave and the ten class days filling in. One of the 24 styles studied from eight repositories
 of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/bauhaus-v1.0.0.html`](dist/bauhaus-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/bauhaus/dist/bauhaus-v1.0.0.html))
+- Web version with every cut: [`dist/bauhaus-v1.0.0.html`](dist/bauhaus-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/bauhaus/dist/bauhaus-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 조형 연구소 여름 학교 is fictional. Every shape is drawn by code; the music is synthesized, with one recorded concert bass drum from a CC0 library.

@@ -8,7 +8,7 @@ names; the core line 올여름, 오려 붙인 사흘 fills the board with an eye
 is the poster. The 30-second cut adds a paper stage with a halftone crowd and a stamped ticket. One of the 24
 styles from the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/paper-collage-v1.0.0.html`](dist/paper-collage-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/paper-collage/dist/paper-collage-v1.0.0.html))
+- Web version with every cut: [`dist/paper-collage-v1.0.0.html`](dist/paper-collage-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/paper-collage/dist/paper-collage-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 종이비행 페스티벌 is fictional, and so are its bands, place and dates. Everything is cut paper drawn in code.

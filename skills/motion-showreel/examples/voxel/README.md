@@ -7,7 +7,7 @@ a line puts the roof on and another the windows: 코드 한 줄에 블록 하나
 five trees, two lamps, and night falling on the village with its windows lit. One of the 24 styles from the series
 after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/voxel-v1.0.0.html`](dist/voxel-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/voxel/dist/voxel-v1.0.0.html))
+- Web version with every cut: [`dist/voxel-v1.0.0.html`](dist/voxel-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/voxel/dist/voxel-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 블록 마을 is fictional. Every block is drawn by code, and every line of code on screen lands on a beat.

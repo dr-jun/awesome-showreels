@@ -8,7 +8,7 @@ its bits: 접고, 오리고, 펼치면 복이 피어요. The 30-second cut adds 
 pinwheel) and the red pattern glowing on a lattice window at night. One of the 24 styles studied from eight
 repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/paper-cut-v1.0.0.html`](dist/paper-cut-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/paper-cut/dist/paper-cut-v1.0.0.html))
+- Web version with every cut: [`dist/paper-cut-v1.0.0.html`](dist/paper-cut-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/paper-cut/dist/paper-cut-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 오림 공방 is fictional. Every fold and cut is drawn by code; the zither, glockenspiel and flute are recordings from a CC0 library.

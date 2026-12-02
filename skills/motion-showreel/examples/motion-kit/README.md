@@ -7,7 +7,7 @@ tied to the core of the project; the name and what it is within 2 seconds; one c
 every text readable), in Korean like the app, and grows a 30-second cut at the same tempo. Every animation in it is
 the app's own: replayed from its demo iframe, or ported from its source.
 
-- Web version with every cut: [`dist/motion-kit-v1.0.0.html`](dist/motion-kit-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/motion-kit/dist/motion-kit-v1.0.0.html))
+- Web version with every cut: [`dist/motion-kit-v1.0.0.html`](dist/motion-kit-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/motion-kit/dist/motion-kit-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > Motion Kit is a real app (a toyz original, Play Objects collection). The demos, controls and code on screen are

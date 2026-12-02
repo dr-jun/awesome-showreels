@@ -8,7 +8,7 @@ flash, 1988 in pink neon, a lens flare sweeps across. The 30-second cut adds a r
 her eye in close-up with the city in the iris, and fireworks over the river. One of the 24 styles studied from eight
 repositories of code-rendered video; only the style is borrowed, and no real anime, song or studio is copied.
 
-- Web version with every cut: [`dist/cel-anime-80s-v1.0.0.html`](dist/cel-anime-80s-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/cel-anime-80s/dist/cel-anime-80s-v1.0.0.html))
+- Web version with every cut: [`dist/cel-anime-80s-v1.0.0.html`](dist/cel-anime-80s-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/cel-anime-80s/dist/cel-anime-80s-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 한강 시티 라이트 1988 is fictional. Every cel is drawn by code; the trumpet, tenor sax and glockenspiel are recordings from a CC0 library, and the city-pop band is the engine's new citypop preset.

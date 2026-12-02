@@ -7,7 +7,7 @@ of every jump and bumps a ? block while a box types 다시, 동전 하나의 모
 three booths and a high-score table; both end at the market gate under pixel fireworks. One of the 24 styles from
 the series after the video *모션그래픽 20가지 톤* (Ai-Con Lab); only the style is borrowed.
 
-- Web version with every cut: [`dist/pixel-platformer-v1.0.0.html`](dist/pixel-platformer-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/pixel-platformer/dist/pixel-platformer-v1.0.0.html))
+- Web version with every cut: [`dist/pixel-platformer-v1.0.0.html`](dist/pixel-platformer-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/pixel-platformer/dist/pixel-platformer-v1.0.0.html))
 - Cuts: `short` (9 bars = 15.0 s), `30` (18 bars = 30.0 s), all at 144 BPM.
 
 > 8비트 장터 2026 is fictional. Every pixel is drawn by code at 480 x 270 and shown at 4x.

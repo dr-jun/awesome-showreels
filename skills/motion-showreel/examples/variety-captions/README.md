@@ -8,7 +8,7 @@ card waves goodbye. The 30-second cut adds the innocent look away (모르는 척
 seconds, and this week's napping champion. The only vertical reel on the wall. One of the 24 styles studied from
 eight repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/variety-captions-v1.0.0.html`](dist/variety-captions-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/variety-captions/dist/variety-captions-v1.0.0.html))
+- Web version with every cut: [`dist/variety-captions-v1.0.0.html`](dist/variety-captions-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/variety-captions/dist/variety-captions-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 냥이네 하숙집 is fictional, and its "footage" is drawn by code. The xylophone, flexatone, slapstick and cowbell are recordings from a CC0 library.

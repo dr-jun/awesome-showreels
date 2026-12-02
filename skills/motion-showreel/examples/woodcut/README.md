@@ -8,7 +8,7 @@ nuruk pressed, a jar waiting a hundred days); the sheet is pulled off the block 
 its red seal: 깎아 새긴 손맛, 백 년. The 30-second cut adds a jar opened to its bubbling brew and the village at
 dusk. One of the 24 styles studied from eight repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/woodcut-v1.0.0.html`](dist/woodcut-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/woodcut/dist/woodcut-v1.0.0.html))
+- Web version with every cut: [`dist/woodcut-v1.0.0.html`](dist/woodcut-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/woodcut/dist/woodcut-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 솔뫼 양조장 is fictional. Every cut, plate and letter is drawn by code; the music plays recorded instruments from two CC0 libraries.

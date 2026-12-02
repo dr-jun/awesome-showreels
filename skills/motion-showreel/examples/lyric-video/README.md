@@ -7,7 +7,7 @@ band in its windows; every syllable pops and turns yellow on the note that sings
 open inside the bus, the route map with the stop board (다음 정류장은 여름입니다) and the chorus under confetti.
 One of the 24 styles studied from eight repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/lyric-video-v1.0.0.html`](dist/lyric-video-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/lyric-video/dist/lyric-video-v1.0.0.html))
+- Web version with every cut: [`dist/lyric-video-v1.0.0.html`](dist/lyric-video-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/lyric-video/dist/lyric-video-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 여름잠 and 「파란 버스」 are fictional, and the lyrics were written for this example. The voice is the engine's formant voice; the glockenspiel is a recording from a CC0 library.

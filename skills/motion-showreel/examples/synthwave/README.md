@@ -8,7 +8,7 @@ stops and the CRT folds to a line. The 30-second cut adds the neon city and a bl
 tearing as it goes by. One of the 24 styles studied from eight repositories of code-rendered video; only the style is
 borrowed.
 
-- Web version with every cut: [`dist/synthwave-v1.0.0.html`](dist/synthwave-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/synthwave/dist/synthwave-v1.0.0.html))
+- Web version with every cut: [`dist/synthwave-v1.0.0.html`](dist/synthwave-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/synthwave/dist/synthwave-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 네온 하이웨이 1986 is fictional. Every frame is drawn by code and the music is synthesized (a new synthwave preset).

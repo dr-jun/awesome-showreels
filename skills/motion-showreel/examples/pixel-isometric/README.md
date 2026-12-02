@@ -7,7 +7,7 @@ the roaster turns, the cat stretches), a flat white gets its heart, and the corn
 the sign lights letter by letter. Nothing here picks a preset: palette, type, motion and music come from `source/`
 and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/pebble-and-bean-v2.1.0.html`](dist/pebble-and-bean-v2.1.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/pixel-isometric/dist/pebble-and-bean-v2.1.0.html))
+- Web version with every cut: [`dist/pebble-and-bean-v2.1.0.html`](dist/pebble-and-bean-v2.1.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/pixel-isometric/dist/pebble-and-bean-v2.1.0.html))
 - Cuts: `short` (7 bars = 19.5 s), `30` (11 bars = 30.7 s), all at 86 BPM.
 
 > Pebble & Bean is fictional. Every name, number and screen is demo content made for this example.

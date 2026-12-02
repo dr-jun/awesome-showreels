@@ -8,7 +8,7 @@ and bows to the hopping rabbit; at the end the boards swing in under the moon: �
 왔는걸요!”) and the escape in leaps past the moon. One of the 24 styles studied from eight repositories of
 code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/shadow-puppet-v1.0.0.html`](dist/shadow-puppet-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/shadow-puppet/dist/shadow-puppet-v1.0.0.html))
+- Web version with every cut: [`dist/shadow-puppet-v1.0.0.html`](dist/shadow-puppet-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/shadow-puppet/dist/shadow-puppet-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 그림자 토끼전 is a fictional show of a public folk tale. Every puppet is drawn by code; the music plays a bowed psaltery, a zither, a flute, a gong and a frame drum recorded for two CC0 libraries.

@@ -8,7 +8,7 @@ night skyline (1966년 서울, 밤 11시); the end card: 그 밤, 서울에는 �
 stop-time (two hands, a briefcase, the band cut to silence, then 기밀 stamped) and a chase through diagonal strips.
 One of the 24 styles studied from eight repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/spy-titles-v1.0.0.html`](dist/spy-titles-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/spy-titles/dist/spy-titles-v1.0.0.html))
+- Web version with every cut: [`dist/spy-titles-v1.0.0.html`](dist/spy-titles-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/spy-titles/dist/spy-titles-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 작전명 비단 is fictional. Every shape is drawn by code; the band plays vibraphone, bass, trumpet and saxophone recorded for two CC0 libraries.

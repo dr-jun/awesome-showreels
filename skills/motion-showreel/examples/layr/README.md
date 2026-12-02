@@ -8,7 +8,7 @@ is within 2 seconds; one core message; at most four scenes; every text readable)
 a 30-second cut at the same tempo. The notes, bundles, layers and brief on screen are the app's own result on its
 fictional sample notes.
 
-- Web version with every cut: [`dist/layr-v1.0.0.html`](dist/layr-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/layr/dist/layr-v1.0.0.html))
+- Web version with every cut: [`dist/layr-v1.0.0.html`](dist/layr-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/layr/dist/layr-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > LAYR is a real app (a toyz original, Chrome Club collection). The notes on screen are its fictional sample notes;

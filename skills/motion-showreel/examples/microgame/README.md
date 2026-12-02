@@ -7,7 +7,7 @@ and the missions get shorter; 5초면 충분해!. The 30-second cut adds the one
 a new mission, and a boss wave of balloons. One of the 24 styles studied from eight repositories of code-rendered
 video; only the style is borrowed, and no real game is copied.
 
-- Web version with every cut: [`dist/microgame-v1.0.0.html`](dist/microgame-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/microgame/dist/microgame-v1.0.0.html))
+- Web version with every cut: [`dist/microgame-v1.0.0.html`](dist/microgame-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/microgame/dist/microgame-v1.0.0.html))
 - Cuts: `short` (9 bars = 15.0 s), `30` (18 bars = 30.0 s), all at 144 BPM.
 
 > 5초 미션 is fictional. Every mission is drawn by code, and the chiptune and its blips and coins are synthesized.

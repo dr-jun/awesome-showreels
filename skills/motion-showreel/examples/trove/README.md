@@ -7,7 +7,7 @@ four scenes; every text readable), in Korean like the app, and grows a 30-second
 in it is the app itself, captured from its production build with its own fictional sample data; the look comes from
 the app's own design tokens.
 
-- Web version with every cut: [`dist/trove-v1.0.1.html`](dist/trove-v1.0.1.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/trove/dist/trove-v1.0.1.html))
+- Web version with every cut: [`dist/trove-v1.0.1.html`](dist/trove-v1.0.1.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/trove/dist/trove-v1.0.1.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > Trove is a real app (a toyz original, Play Objects collection). The links, domains and titles on screen are its

@@ -7,7 +7,7 @@ name and what it is within 2 seconds; one core message; at most four scenes; eve
 app, and grows a 30-second cut at the same tempo. Every card, panel and link in it is the app's own, captured from its
 production build with its own fictional sample space; the look comes from the app's own design tokens.
 
-- Web version with every cut: [`dist/orbit-note-v1.0.1.html`](dist/orbit-note-v1.0.1.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/orbit-note/dist/orbit-note-v1.0.1.html))
+- Web version with every cut: [`dist/orbit-note-v1.0.1.html`](dist/orbit-note-v1.0.1.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/orbit-note/dist/orbit-note-v1.0.1.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > Orbit Note is a real app (a toyz original, Play Objects collection). The cards and links on screen are its fictional

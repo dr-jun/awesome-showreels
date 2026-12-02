@@ -9,7 +9,7 @@ counts 10^0 m down to 10^-10 m. Inside the atom: 한 번 더 들여다보면, �
 to the table. The 15-second cut takes the middle eight steps in eight beats. One of the 24 styles studied from eight
 repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/zoom-dive-v1.0.0.html`](dist/zoom-dive-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/zoom-dive/dist/zoom-dive-v1.0.0.html))
+- Web version with every cut: [`dist/zoom-dive-v1.0.0.html`](dist/zoom-dive-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/zoom-dive/dist/zoom-dive-v1.0.0.html))
 - Cuts: `short` (6 bars = 15.0 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > 끝없는 확대 is fictional. Every layer is drawn by code; the glockenspiel and tubular bell are recordings from a CC0 library.

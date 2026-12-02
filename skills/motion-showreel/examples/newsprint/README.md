@@ -3,7 +3,7 @@
 A small-town front page, its stylebook and the e-edition go in; a steady, civic reel comes out: page A1 rolls off the press, a halftone photo, numbers set as cast slugs, one red plate. Nothing here picks a preset: palette, type, motion and music were derived from `source/` and written to `style.json` with the reasoning for every decision.
 
 - Demo (short cut, with its music): [`assets/demo-newsprint-v1.0.0.mp4`](../../../../assets/demo-newsprint-v1.0.0.mp4)
-- Web version with every cut: [`dist/tamsin-valley-courier-v1.0.0.html`](dist/tamsin-valley-courier-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/newsprint/dist/tamsin-valley-courier-v1.0.0.html))
+- Web version with every cut: [`dist/tamsin-valley-courier-v1.0.0.html`](dist/tamsin-valley-courier-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/newsprint/dist/tamsin-valley-courier-v1.0.0.html))
 - Cuts: `short` (7 bars = 17.5 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > The Tamsin Valley Courier is fictional. Every name, number and screen is demo content made for this example.

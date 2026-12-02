@@ -9,7 +9,7 @@ flies home, the injury niche is ringed at 175 µm and the enrichment bars rise; 
 generated illustration of the niche's three cells. Nothing here picks a preset: palette, type, motion and music come
 from `source/` and are written to `style.json` with the reasoning for every decision.
 
-- Web version with every cut: [`dist/alveolar-repair-atlas-v2.0.0.html`](dist/alveolar-repair-atlas-v2.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/academic-paper/dist/alveolar-repair-atlas-v2.0.0.html))
+- Web version with every cut: [`dist/alveolar-repair-atlas-v2.0.0.html`](dist/alveolar-repair-atlas-v2.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/academic-paper/dist/alveolar-repair-atlas-v2.0.0.html))
 - Cuts: `short` (7 bars = 17.5 s), `30` (12 bars = 30.0 s), all at 96 BPM.
 
 > A spatial multiome atlas of human alveolar repair is fictional. Every name, number and screen is demo content made for this example.

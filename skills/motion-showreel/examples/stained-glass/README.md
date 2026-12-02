@@ -8,7 +8,7 @@ the glass warms toward evening: 햇빛이 시간을 칠합니다. The 30-second 
 and the collection (a vase, a bowl, a lampshade of glass petals). One of the 24 styles studied from eight repositories
 of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/stained-glass-v1.0.0.html`](dist/stained-glass-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/stained-glass/dist/stained-glass-v1.0.0.html))
+- Web version with every cut: [`dist/stained-glass-v1.0.0.html`](dist/stained-glass-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/stained-glass/dist/stained-glass-v1.0.0.html))
 - Cuts: `short` (5 bars = 15.0 s), `30` (10 bars = 30.0 s), all at 80 BPM.
 
 > 빛뜰 미술관 is fictional. Every piece of glass is drawn by code; the music plays a pipe organ, chimes, bells and a flute recorded for two CC0 libraries.

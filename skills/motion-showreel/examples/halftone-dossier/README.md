@@ -8,7 +8,7 @@ and red string runs to the door; the case closes on a halftone photo of the parc
 사건 종결: 택배는 문 앞에. The 30-second cut adds the waybill under a magnifying glass and the app itself. One of the
 24 styles studied from eight repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/halftone-dossier-v1.0.0.html`](dist/halftone-dossier-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/halftone-dossier/dist/halftone-dossier-v1.0.0.html))
+- Web version with every cut: [`dist/halftone-dossier-v1.0.0.html`](dist/halftone-dossier-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/halftone-dossier/dist/halftone-dossier-v1.0.0.html))
 - Cuts: `short` (8 bars = 15.0 s), `30` (16 bars = 30.0 s), all at 128 BPM.
 
 > 어디쯤 택배 is fictional. Every halftone, stamp and card is drawn by code; the band plays recorded instruments from two CC0 libraries.

@@ -8,7 +8,7 @@ shirt); at the end the camera pulls back until the whole journey fits: 버린 �
 adds the bin, the collection truck and the spool of thread. One of the 24 styles studied from eight repositories of
 code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/sticker-explainer-v1.0.0.html`](dist/sticker-explainer-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/sticker-explainer/dist/sticker-explainer-v1.0.0.html))
+- Web version with every cut: [`dist/sticker-explainer-v1.0.0.html`](dist/sticker-explainer-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/sticker-explainer/dist/sticker-explainer-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 궁금상자 is fictional and its numbers are made up; the steps are the common recycling process, simplified. Every sticker is drawn by code; the marimba, pizzicato and glockenspiel are recordings from two CC0 libraries.

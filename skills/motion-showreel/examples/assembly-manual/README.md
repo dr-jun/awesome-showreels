@@ -8,7 +8,7 @@ screws turn in under the screwdriver; the finished shelf fills with books and a 
 30-second cut gives each step its own page with an OK or wrong-way panel. One of the 24 styles studied from eight
 repositories of code-rendered video; only the style is borrowed.
 
-- Web version with every cut: [`dist/assembly-manual-v1.0.0.html`](dist/assembly-manual-v1.0.0.html) ([play in the browser](https://raw.githack.com/AwesomeZun/Awesome-Showreels/main/skills/motion-showreel/examples/assembly-manual/dist/assembly-manual-v1.0.0.html))
+- Web version with every cut: [`dist/assembly-manual-v1.0.0.html`](dist/assembly-manual-v1.0.0.html) ([play in the browser](https://raw.githack.com/dr-jun/awesome-showreels/main/skills/motion-showreel/examples/assembly-manual/dist/assembly-manual-v1.0.0.html))
 - Cuts: `short` (7 bars = 15.0 s), `30` (14 bars = 30.0 s), all at 112 BPM.
 
 > 반듯 선반 is fictional. Every line is drawn by code; the xylophone and woodblock are recordings from a CC0 library.
